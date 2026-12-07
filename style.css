@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    width: 900px;
+    height: 600px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 5px gray
+}
+.player {   
+    background-image: linear-gradient(135deg, rgb(0, 81, 81), rgb(14, 2, 63));
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    color: white;
+    border-radius:0 20px 20px 0;
+    height: 100%;
+    gap: 10px;
+
+
+
+
+}
+img {
+    height: 120px;
+background-color: rgba(255, 254, 254, 0.287);
+padding: 20px;
+border-radius: 50%;
+margin-bottom: 20px;
+animation: rotation 15s infinite linear;
+
+}
+@keyframes rotation {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.list {
+    width: 50%;
+    height: 100%;
+}
+.control button{
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    background-color: rgba(253, 253, 253, 0.252);
+    color: white;
+    margin-left: 10px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.control button:hover {
+    background-color: rgba(253, 253, 253, 0.436);
+}
+.control button:active{
+    scale: 0.9;
+}
+#searchInput{
+    width: 85%;
+    border: none;
+    outline: none;
+    border: 2px solid rgb(7, 152, 165);
+    border-radius: 5px;
+    padding: 5px;
+    margin: 20px;
+    transition: 0.5s;
+
+}
+#searchInput:focus{
+    box-shadow: 0 0 2px 2px rgb(27, 255, 251);
+    scale: 1.05;
+}
+#surahList {
+  list-style: none;
+  padding: 12px;
+  margin: 0;
+  max-height: 450px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #ffffff;
+  border-radius: 14px;
+}
+
+/* Each Surah row styled as a wide button */
+#surahList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background-color: #f9f9fc;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+  user-select: none;
+}
+
+/* Hover state */
+#surahList li:hover {
+  background-color: #f3f1fc;
+}
+
+/* Subtle press effect */
+#surahList li:active {
+  transform: scale(0.995);
+}
+
+/* Active/Selected state matching "1. سُورَةُ ٱلْفَاتِحَةِ" */
+#surahList li.active {
+  background-color: #f4f2fc;
+  border-color: #b7aae8;
+}
+
+/* English name on the left */
+#surahList li small {
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+/* Numbered Arabic name on the right */
+#surahList li span {
+  color: #111827;
+  font-size: 1.15rem;
+  font-weight: 600;
+}

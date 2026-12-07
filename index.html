@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قرأن كريم</title>
+    <link rel="icon" href="665.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="player">
+            <div class="image">
+                <img src="star.png" alt="">
+            </div>
+            <h2 id="surahName">اختر السورة</h2>
+            <p id="readerName">القارئ</p>
+            <audio id="audioPlayer" controls></audio>
+            <div class="control">
+                <button id="prevBtn">السابقة</button>
+                <button id="playBtn">تشغيل</button>
+                <button id="nextBtn">التالية</button>
+            </div>
+        </div>
+        <div class="list">
+             <div class="search-box">
+        <input type="text" id="searchInput" placeholder="ابحث عن السورة...">
+
+        </div>
+        <ul id="surahList">
+
+        </ul>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
