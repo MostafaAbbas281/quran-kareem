@@ -1,0 +1,169 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 400px;
+    height: 571px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 3px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* قسم المشغل في الأعلى */
+.player {
+    background-image: linear-gradient(135deg, rgb(0, 81, 81), rgb(14, 2, 63));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 16px;
+    color: white;
+    border-radius: 0 0 20px 20px;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.player img {
+    width: 65px;
+    height: 65px;
+    background-color: rgba(255, 254, 254, 0.28);
+    padding: 10px;
+    border-radius: 50%;
+    animation: rotation 15s infinite linear;
+}
+
+@keyframes rotation {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.player h2 {
+    font-size: 1.15rem;
+    text-align: center;
+}
+
+.player p {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+#audioPlayer {
+    width: 100%;
+    height: 36px;
+    margin: 2px 0;
+}
+
+.control {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+}
+
+.control button {
+    flex: 1;
+    border: none;
+    padding: 8px 0;
+    border-radius: 6px;
+    background-color: rgba(253, 253, 253, 0.25);
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.control button:hover {
+    background-color: rgba(253, 253, 253, 0.43);
+}
+
+.control button:active {
+    scale: 0.95;
+}
+
+/* قسم القائمة يأخذ باقي الـ 571px */
+.list {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    background-color: #ffffff;
+}
+
+#searchInput {
+    width: 100%;
+    outline: none;
+    border: 2px solid rgb(7, 152, 165);
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+#searchInput:focus {
+    box-shadow: 0 0 3px 1px rgb(27, 255, 251);
+}
+
+#surahList {
+    list-style: none;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 2px;
+}
+
+#surahList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 10px;
+    background-color: #f9f9fc;
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    transition: 0.2s;
+    user-select: none;
+}
+
+#surahList li:hover {
+    background-color: #f3f1fc;
+}
+
+#surahList li.active {
+    background-color: #f4f2fc;
+    border-color: #b7aae8;
+}
+
+#surahList li span {
+    color: #111827;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+#surahList li small {
+    color: #6b7280;
+    font-size: 0.85rem;
+}
